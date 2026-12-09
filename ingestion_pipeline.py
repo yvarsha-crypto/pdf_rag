@@ -91,7 +91,7 @@ def create_vector_store(chunks, persist_directory="db/chroma_db"):
 def main():
     print("Starting the ingestion pipeline...")
     
-    quantum_path = os.path.join(os.path.dirname(__file__),"quantum")
+    quantum_path = os.path.join(os.path.dirname(__file__),"directory_name")
     documents = load_documents(quantum_path)
 
     #chunk the documents into smaller pieces
